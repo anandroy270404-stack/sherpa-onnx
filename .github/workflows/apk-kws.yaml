@@ -37,10 +37,10 @@ jobs:
           ndk-version: r27c
           link-to-sdk: true
 
-      - name: Build KWS APK
-        run: |
-          cd scripts/apk
-          bash build-apk-kws.sh
+     - name: Build KWS APK
+  run: |
+    cd scripts/apk
+    bash build-apk-kws.sh
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
