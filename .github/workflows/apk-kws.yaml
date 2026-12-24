@@ -38,7 +38,7 @@ jobs:
           link-to-sdk: true
 
      - name: Build KWS APK
-  run: |
+       run: |
     cd scripts/apk
     bash build-apk-kws.sh
 
